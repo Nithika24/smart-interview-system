@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Results — InterviewAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="results-body">
+  <nav class="interview-nav">
+    <div class="brand small">
+      <span class="brand-icon">◈</span>
+      <span class="brand-name">InterviewAI</span>
+    </div>
+    <div class="nav-right">
+      <button class="btn-ghost" onclick="window.location.href='interview.html'">New Session</button>
+      <button class="btn-ghost" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+  <div class="results-container">
+    <div class="score-hero">
+      <div class="score-ring-wrap">
+        <svg class="score-ring" viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="52" class="ring-bg"/>
+          <circle cx="60" cy="60" r="52" class="ring-fill" id="score-ring-fill"
+                  stroke-dasharray="327" stroke-dashoffset="327"/>
+        </svg>
+        <div class="score-center">
+          <span class="score-number" id="final-score">0</span>
+          <span class="score-label">/ 100</span>
+        </div>
+      </div>
+      <div class="score-summary">
+        <h1 id="result-title">Your Results</h1>
+        <p id="result-subtitle">Session complete</p>
+        <div class="result-tags" id="result-tags"></div>
+      </div>
+    </div>
+    <div class="metrics-row">
+      <div class="metric-card">
+        <div class="metric-icon">🎯</div>
+        <div class="metric-val" id="met-technical">—</div>
+        <div class="metric-name">Technical Accuracy</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-icon">💬</div>
+        <div class="metric-val" id="met-communication">—</div>
+        <div class="metric-name">Communication</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-icon">✅</div>
+        <div class="metric-val" id="met-completeness">—</div>
+        <div class="metric-name">Completeness</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-icon">⚡</div>
+        <div class="metric-val" id="met-answered">—</div>
+        <div class="metric-name">Questions Answered</div>
+      </div>
+    </div>
+    <div class="review-section">
+      <h2>Answer Review</h2>
+      <div id="review-list" class="review-list"></div>
+    </div>
+    <div class="suggestions-section">
+      <h2>🚀 Overall Recommendations</h2>
+      <div id="suggestions-list" class="suggestions-list"></div>
+    </div>
+    <div class="history-section">
+      <h2>Session History</h2>
+      <div id="history-list" class="history-list"></div>
+    </div>
+    <div class="result-actions">
+      <button class="btn-primary large" onclick="window.location.href='interview.html'">Practice Again →</button>
+      <button class="btn-secondary" onclick="downloadReport()">Download Report</button>
+    </div>
+  </div>
+  <script src="../js/results.js"></script>
+</body>
+</html>

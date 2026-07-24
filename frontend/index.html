@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>InterviewAI — Smart Interview Training</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="auth-body">
+  <div class="auth-split">
+    <div class="auth-left">
+      <div class="brand">
+        <span class="brand-icon">◈</span>
+        <span class="brand-name">InterviewAI</span>
+      </div>
+      <div class="hero-text">
+        <h1>Ace your next<br><em>interview</em><br>with AI coaching</h1>
+        <p>Practice technical & HR questions. Get real-time AI feedback on your answers, communication, and confidence.</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Questions</span></div>
+        <div class="stat"><span class="stat-num">AI</span><span class="stat-label">Feedback</span></div>
+        <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Practice</span></div>
+      </div>
+      <div class="left-bg-shape"></div>
+    </div>
+    <div class="auth-right">
+      <div class="tab-switch">
+        <button class="tab-btn active" onclick="showTab('login')">Login</button>
+        <button class="tab-btn" onclick="showTab('signup')">Sign Up</button>
+      </div>
+      <div id="login-tab" class="auth-form active">
+        <h2>Welcome back</h2>
+        <p class="form-sub">Continue your interview practice</p>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" id="login-email" placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" id="login-password" placeholder="••••••••" />
+        </div>
+        <button class="btn-primary" onclick="handleLogin()">Login →</button>
+        <p class="demo-hint">Demo: use any email + password</p>
+      </div>
+      <div id="signup-tab" class="auth-form">
+        <h2>Create account</h2>
+        <p class="form-sub">Start your AI-powered practice</p>
+        <div class="field">
+          <label>Full Name</label>
+          <input type="text" id="signup-name" placeholder="Your Name" />
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" id="signup-email" placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" id="signup-password" placeholder="Create a password" />
+        </div>
+        <div class="field">
+          <label>Role Target</label>
+          <select id="signup-role">
+            <option>Software Engineer</option>
+            <option>Data Scientist</option>
+            <option>Product Manager</option>
+            <option>Frontend Developer</option>
+            <option>Backend Developer</option>
+            <option>DevOps Engineer</option>
+          </select>
+        </div>
+        <button class="btn-primary" onclick="handleSignup()">Create Account →</button>
+      </div>
+      <div id="auth-msg" class="auth-msg"></div>
+    </div>
+  </div>
+  <script src="js/auth.js"></script>
+</body>
+</html>
